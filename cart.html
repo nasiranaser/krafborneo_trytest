@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your cart | KRAFBORNEO</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cart">
+<div id="site-header"></div>
+<main id="main">
+  <div class="panel-card">
+    <span class="hero-kicker">Shopping Cart</span>
+    <h1>Your cart</h1>
+    <p id="status" role="status"></p>
+    <div id="cart"></div>
+    <p class="total">Total <strong id="total">RM0.00</strong></p>
+    <div class="actions">
+      <a class="button secondary-outline" href="index.html">Continue Shopping</a>
+      <button type="button" class="primary" id="checkout" onclick="window.location.href='checkout.php'">Proceed to Checkout</button>
+    </div>
+  </div>
+</main>
+<div id="site-footer"></div>
+<script src="app.js"></script>
+</body>
+</html>
